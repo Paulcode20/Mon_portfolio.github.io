@@ -1,0 +1,81 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Paul Code</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <img src="moi.png" alt="Photo de Paul Code" class="profile-pic">
+    <h1>Paul Code</h1>
+    <p>Développeur web & passionné de programmation</p>
+    <button id="themeBtn">🌙 Mode sombre</button>
+</header>
+<nav>
+    <a href="#about">À propos</a>
+    <a href="#skills">Compétences</a>
+    <a href="#projects">Projets</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>À propos de moi</h2>
+    <p>
+        Je suis passionné par la programmation, le web et la résolution de problèmes.
+        J’aime apprendre Python, JavaScript et créer des projets interactifs.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Compétences</h2>
+    <div class="cards">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+        <div class="card">Git & GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projets</h2>
+    <div class="cards">
+        <div class="card project">
+            <h3>Mini jeu Python</h3>
+            <p>Jeu simple avec conditions et boucles</p>
+        </div>
+        <div class="card project">
+            <h3>Portfolio Web</h3>
+            <p>Site responsive avec HTML, CSS et JS</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+  <h2 class="animate">Contact</h2>
+
+  <form id="contact-form" class="animate">
+    <input type="text" name="from_name" placeholder="Ton nom" required class="animate">
+    <input type="email" name="from_email" placeholder="Ton email" required class="animate">
+    <textarea name="message" placeholder="Ton message" required class="animate"></textarea>
+
+    <button type="submit" id="send-btn" class="animate">
+      <span class="btn-text">Envoyer</span>
+      <span class="loader"></span>
+    </button>
+  </form>
+
+  <p id="status" class="animate"></p>
+</section>
+
+<footer>
+    <p>© 2026 - Paul Code</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="contact.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
